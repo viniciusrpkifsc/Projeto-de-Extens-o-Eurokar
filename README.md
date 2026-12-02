@@ -63,8 +63,4 @@ O recibo é gerado em PDF e inclui:
 - Tabela de peças utilizadas (código, descrição, qtd, valor unitário, subtotal)
 - Resumo financeiro (mão de obra, peças, total)
 - Observações
-- Rodapé informativo (documento não fiscal)#� �P�r�o�j�e�t�o�-�d�e�-�E�x�t�e�n�s�-�o�-�E�u�r�o�k�a�r�
-�
-�#� �P�r�o�j�e�t�o�-�d�e�-�E�x�t�e�n�s�-�o�-�E�u�r�o�k�a�r�
-�
-�
+- Rodapé informativo (documento não fiscal)
