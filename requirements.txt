@@ -1,0 +1,5 @@
+# Eurokar - Sistema de Gestão de Estoque e Controle de Notas
+# Dependências do projeto
+
+sqlalchemy>=2.0.0
+fpdf2>=2.7.0
